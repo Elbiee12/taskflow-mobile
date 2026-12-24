@@ -223,7 +223,7 @@ def main(page: ft.Page) -> None:
                             ),
                         ],
                     ),
-                    ft.Text("Halo, Habibi", size=22, weight=ft.FontWeight.BOLD, color="#FFFFFF"),
+                    ft.Text("Halo, Lastiar", size=22, weight=ft.FontWeight.BOLD, color="#FFFFFF"),
                     ft.Text(
                         f"{datetime.now().strftime('%a, %d %b %Y')} · {stats['in_progress']} tugas aktif",
                         size=12.5,
