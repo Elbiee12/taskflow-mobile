@@ -1,0 +1,17 @@
+[project]
+name = "taskflow_mobile"
+version = "1.0.0"
+description = "Aplikasi manajemen tugas kuliah bergaya Google Classroom"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.0.0",
+]
+
+[tool.flet]
+org = "com.habibi.taskflow"
+product = "ClassFlow"
+company = "Habibi"
+copyright = "Copyright (C) 2026 Muhammad Habibi"
+
+[tool.flet.android]
+permissions = ["android.permission.INTERNET"]
